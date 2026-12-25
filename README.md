@@ -133,13 +133,13 @@ bash scripts/build-preview.sh
 
 ## 授权
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
-本项目用 MIT 授权，著作权声明是 `Copyright (c) 2026 GGbone (iskshadow195563)`。
+本项目以 **MITNC-1.1（MIT + No Capture）** 授权，著作权声明是 `Copyright (c) 2026 GGbone (iskshadow195563)`。完整条款见 [`LICENSE`](LICENSE)。这是 source-available 授权，不是 OSI 认可的 open source 授权。
 
-MIT 覆盖：`install.sh`、`uninstall.sh`、`check.sh`、`scripts/` 里的构建脚本、`theme/` 里的主题设置和脚本生成的图标、九宫格边框，以及 imagegen 生成的背景图。可以随意使用、修改、再分发、商用，保留 `LICENSE` 里的著作权和授权声明就行。
+MITNC-1.1 覆盖：`install.sh`、`uninstall.sh`、`check.sh`、`scripts/` 里的构建脚本、`theme/` 里的主题设置和脚本生成的图标、九宫格边框，以及 imagegen 生成的背景图。不属于 Excluded Party 的人可以自由使用、修改、再分发、商用，保留 `LICENSE` 里的著作权声明、授权条款和 SPDX 标识就行。被排除的是用公开作品训练通用模型、又对公众研究设限或只向特邀群体开放前沿能力的 AI 实验室及其受控集团；个人、初创公司和其他不满足这些行为条件的公司不受影响，商业使用同样免费。
 
-第三方元件不归 MIT 管：
+第三方元件不归 MITNC-1.1 管：
 
 - 字体：Noto Sans CJK 转出来的 PF2 文件，按 SIL Open Font License 1.1 授权，全文见 [`licenses/Noto-OFL.txt`](licenses/Noto-OFL.txt)。
 - GRUB：GNU GPL v3，是电脑上的系统组件，本包不带它。
